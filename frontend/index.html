@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>ML Code Exec</title>
+    <style>
+      body { font-family: system-ui, sans-serif; margin: 0; background:#0b0d12; color:#e5e7eb;}
+      header { padding: 16px 20px; border-bottom:1px solid #1f2937;}
+      main { padding: 20px; display:grid; gap:18px; grid-template-columns: 1fr 1fr;}
+      section { background:#111827; border:1px solid #1f2937; border-radius:10px; padding:16px;}
+      label { display:block; margin:8px 0 4px; color:#9ca3af;}
+      input, select, textarea { width:100%; padding:10px; border-radius:8px; border:1px solid #374151; background:#0b0f1a; color:#e5e7eb;}
+      button { background:#3b82f6; color:white; border:none; padding:10px 14px; border-radius:8px; cursor:pointer;}
+      .row { display:flex; gap:8px; }
+      pre { white-space: pre-wrap; background:#0b0f1a; padding:10px; border-radius:8px;}
+    </style>
+  </head>
+  <body>
+    <header><h3>Multi-Language Code Execution (MVP)</h3></header>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
